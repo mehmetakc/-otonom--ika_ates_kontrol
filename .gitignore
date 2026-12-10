@@ -1,0 +1,7 @@
+*.pt
+balistik_hafiza.csv
+ika_kayit_*.png
+__pycache__/
+*.py[cod]
+venv/
+.env
